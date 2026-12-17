@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1e3c72">
+<title>அரசு உயர்நிலைப் பள்ளி, பாலவாடி - பத்தாம் வகுப்பு தமிழ் வினாடி வினா</title>
+<style>
+:root{--blue:#1e40af;--deep:#1e3c72;--green:#15803d;--red:#b91c1c;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;padding:18px;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);font-family:"Noto Sans Tamil","Latha","Nirmala UI",Arial,sans-serif;color:#243047;min-height:100vh}
+.wrap{max-width:1120px;margin:auto;background:white;border-radius:18px;overflow:hidden;box-shadow:0 12px 32px #0005}.header{background:linear-gradient(90deg,#1e3c72,#2a5298);color:white;text-align:center;padding:20px 14px;border-bottom:4px solid #ffd700}.header h1{font-size:1.5rem;margin:0 0 7px}.header p{margin:0;color:#ffeb3b;font-weight:bold}.screen{padding:24px}.hidden{display:none!important}.panel{background:#f8fafc;border:1px solid #dbe3ef;border-radius:12px;padding:18px;margin:12px 0}.formrow{display:flex;flex-wrap:wrap;gap:14px;align-items:end}.field{flex:1;min-width:220px}.field label{display:block;font-weight:bold;margin-bottom:7px}.field input,.field select{width:100%;padding:11px;border:1px solid #94a3b8;border-radius:8px;font:inherit;background:white}.lesson-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px;margin-top:12px}.lesson{display:flex;gap:8px;align-items:center;background:white;border:1px solid #dbe3ef;padding:10px;border-radius:8px}.lesson input{width:18px;height:18px}.btn{border:0;border-radius:8px;padding:11px 17px;background:#2563eb;color:white;font:inherit;font-weight:bold;cursor:pointer}.btn:hover{filter:brightness(.92)}.btn.secondary{background:#475569}.btn.green{background:#15803d}.btn.orange{background:#c2410c}.btn:disabled{opacity:.45;cursor:not-allowed}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#f1f5f9;padding:12px 18px;border-bottom:1px solid #cbd5e1;font-weight:bold}.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px}.quiz-left{padding:24px}.palette{background:#f8fafc;padding:18px;border-left:1px solid #e2e8f0}.badge{display:inline-block;background:#e0e7ff;color:#1e40af;border-radius:20px;padding:6px 12px;font-weight:bold;font-size:.9rem}.question{font-size:1.2rem;font-weight:bold;line-height:1.8;margin:18px 0}.options{display:grid;gap:11px}.option{width:100%;text-align:left;background:white;border:2px solid #cbd5e1;border-radius:9px;padding:13px;font:inherit;line-height:1.65;cursor:pointer}.option:hover:not(:disabled){border-color:#2563eb;background:#eff6ff}.option.correct{background:#dcfce7;border-color:#16a34a;color:#14532d}.option.wrong{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}.feedback{margin-top:16px;padding:14px;border-radius:9px;line-height:1.7}.feedback.success{background:#f0fdf4;border:1px solid #86efac}.feedback.error{background:#fef2f2;border:1px solid #fca5a5}.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.palette h3{text-align:center;color:#1e3a8a;margin:0 0 14px}.palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.pal{aspect-ratio:1;border:1px solid #cbd5e1;background:white;border-radius:7px;font-weight:bold;cursor:pointer}.pal.active{outline:3px solid #93c5fd}.pal.good{background:#16a34a;color:white}.pal.bad{background:#dc2626;color:white}.legend{font-size:.86rem;line-height:1.9;margin-top:15px}.result{text-align:center;padding:32px 18px}.score{font-size:2rem;font-weight:bold;color:#1e40af;margin:16px}.history{width:100%;border-collapse:collapse;margin-top:14px}.history th,.history td{border:1px solid #dbe3ef;padding:8px;text-align:left}.history th{background:#eff6ff}.small{font-size:.9rem;color:#475569}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.notice{background:#fff7ed;border:1px solid #fed7aa;padding:11px;border-radius:8px;line-height:1.6}
+@media(max-width:760px){body{padding:8px}.quiz-layout{grid-template-columns:1fr}.palette{border-left:0;border-top:1px solid #e2e8f0}.palette-grid{grid-template-columns:repeat(7,1fr)}.quiz-left{padding:16px}.screen{padding:16px}.header h1{font-size:1.2rem}}
+</style></head><body><main class="wrap"><header class="header"><h1>அரசு உயர்நிலைப் பள்ளி, பாலவாடி</h1><p>பத்தாம் வகுப்பு – தமிழ் (ஒரு மதிப்பெண் வினாடி வினா)</p></header>
+<section id="setup" class="screen">
+<h2>வினாடி வினா அமைப்புகள்</h2>
+<div class="panel"><div class="formrow"><div class="field"><label for="studentName">மாணவர் பெயர்</label><input id="studentName" type="text" placeholder="மாணவர் பெயரை உள்ளிடவும்" maxlength="60"></div><div class="field"><label for="questionCount">வினா எண்ணிக்கை</label><select id="questionCount"><option value="5">5 வினாக்கள்</option><option value="10" selected>10 வினாக்கள்</option><option value="15">15 வினாக்கள்</option><option value="20">20 வினாக்கள்</option><option value="all">அனைத்து வினாக்களும்</option></select></div></div></div>
+<div class="panel"><h3>பாடம் / இயல் தேர்வு</h3><p class="small">தேவையான இயல்களைத் தேர்ந்தெடுக்கவும். ஒன்றுக்கு மேற்பட்ட இயல்களைத் தேர்ந்தெடுக்கலாம்.</p><div id="lessonChoices" class="lesson-grid"></div><div class="actions"><button class="btn secondary" type="button" id="selectAll">அனைத்தையும் தேர்வு செய்</button><button class="btn secondary" type="button" id="clearAll">தேர்வை நீக்கு</button></div></div>
+<div class="notice">குறிப்பு: இந்தக் கோப்பில் தற்போது உள்ள வினாக்கள் 7 இயல்களிலிருந்து மொத்தம் 35. இணைய இணைப்பு தேவையில்லை. மாணவர்களின் முடிவுகள் இந்தக் கணினியின் உலாவியில் மட்டும் சேமிக்கப்படும்.</div>
+<div class="actions"><button class="btn green" id="startBtn" type="button">வினாடி வினாவைத் தொடங்கு</button></div>
+<div class="panel"><h3>மாணவர் மதிப்பெண் பதிவேடு</h3><p class="small">இந்தக் கணினியில் முன்பு முடித்த தேர்வுகளின் பதிவுகள்.</p><div id="historyArea"></div><div class="actions"><button class="btn secondary" id="clearHistory" type="button">பதிவேட்டை அழி</button></div></div>
+</section>
+<div id="quizArea" class="hidden"><div class="toolbar"><span id="counter">வினா: 1</span><span id="score">மதிப்பெண்: 0</span><div class="top-actions"><button class="btn secondary" id="shuffleBtn">வினாக்களை மாற்று</button><button class="btn orange" id="finishBtn">தேர்வை நிறைவு செய்</button></div></div>
+<div class="quiz-layout"><section class="quiz-left"><span id="unit" class="badge"></span><div id="question" class="question"></div><div id="options" class="options"></div><div id="feedback" class="feedback hidden"></div><div class="nav"><button class="btn secondary" id="prevBtn">முந்தைய வினா</button><button class="btn" id="nextBtn">அடுத்த வினா</button></div></section>
+<aside class="palette"><h3>வினா எண் பட்டியல்</h3><div id="paletteGrid" class="palette-grid"></div><div class="legend">🔵 தற்போதைய வினா<br>🟩 சரியான விடை<br>🟥 தவறான விடை<br>⬜ விடையளிக்காதது</div></aside></div></div>
+<section id="result" class="result hidden"><h2>தேர்வு நிறைவடைந்தது!</h2><p id="resultStudent"></p><div id="finalScore" class="score"></div><h3 id="percent"></h3><p id="message"></p><div class="actions" style="justify-content:center"><button class="btn secondary" id="reviewBtn">விடைகளைச் சரிபார்</button><button class="btn green" id="nextStudentBtn">அடுத்த மாணவர்</button><button class="btn" id="newQuizBtn">மீண்டும் அமைப்புகள்</button></div></section>
+</main>
+<script>
+const quizData = new Array(
+// இயல் 1
+{
+unit: "இயல் 1 - அமுதஊற்று",
+q: "காலக்கணிதம் கவிதையில் இடம்பெற்ற தொடர் எது?",
+options: new Array(
+"இகழ்ந்தால் என்மனம் இறந்து விடாது",
+"என்மனம் இகழ்ந்தால் இறந்து விடாது",
+"இகழ்ந்தால் இறந்து விடாது என்மனம்",
+"என்மனம் இறந்து விடாது இகழ்ந்தால்"
+),
+answer: "இகழ்ந்தால் என்மனம் இறந்து விடாது",
+explanation: "கண்ணதாசன் இயற்றிய காலக்கணிதம் கவிதையில் 'புகழ்ந்தால் என்னுடல் புல்லரிக்காது; இகழ்ந்தால் என்மனம் இறந்து விடாது' என்ற தொடர் இடம்பெற்றுள்ளது."
+},
+{
+unit: "இயல் 1 - அமுதஊற்று",
+q: "'காய்ந்த இலையும் காய்ந்த தோகையும்' நிலத்துக்கு நல்ல உரங்கள். இத்தொடரில் அடிக்கோடிட்ட பகுதி குறிப்பிடுவது -",
+options: new Array(
+"இலையும் சருகும்",
+"தோகையும் சண்டும்",
+"தாளும் ஓலையும்",
+"சருகும் சண்டும்"
+),
+answer: "சருகும் சண்டும்",
+explanation: "பாவாணரின் தமிழ்ச்சொல் வளம் பாடப்பகுதியின்படி காய்ந்த இலை 'சருகு' என்றும், காய்ந்த தோகை 'சண்டு' என்றும் அழைக்கப்படும்."
+},
+{
+unit: "இயல் 1 - அமுதஊற்று",
+q: "எந்தமிழ்நா என்பதைப் பிரித்தால் இவ்வாறு வரும் -",
+options: new Array(
+"எந் + தமிழ் + நா",
+"எந்த + தமிழ் + நா",
+"எம் + தமிழ் + நா",
+"எந்தம் + தமிழ் + நா"
+),
+answer: "எம் + தமிழ் + நா",
+explanation: "'எந்தமிழ்நா' என்பது 'எம் + தமிழ் + நா' எனப் பிரியும் (எம்முடைய தமிழ் நாக்கு)."
+},
+{
+unit: "இயல் 1 - அமுதஊற்று",
+q: "'கேட்டவர் மகிழப் பாடிய பாடல் இது' - தொடரில் இடம்பெற்றுள்ள தொழிற்பெயரும் வினையாலணையும் பெயரும் முறையே -",
+options: new Array(
+"பாடிய; கேட்டவர்",
+"பாடல்; பாடிய",
+"கேட்டவர்; பாடிய",
+"பாடல்; கேட்டவர்"
+),
+answer: "பாடல்; கேட்டவர்",
+explanation: "'பாடல்' என்பது தொழிலைக் குறிக்கும் தொழிற்பெயர்; 'கேட்டவர்' என்பது பாட்டைக் கேட்ட கருத்தாவைக் குறிக்கும் வினையாலணையும் பெயர்."
+},
+{
+unit: "இயல் 1 - அமுதஊற்று",
+q: "வேர்க்கடலை, மிளகாய் விதை, மாங்கொட்டை ஆகியவற்றைக் குறிப்பது -",
+options: new Array(
+"குலைப்பெயர் வகை",
+"மணிப்பெயர் வகை",
+"கிளைப்பெயர் வகை",
+"இலைப்பெயர் வகை"
+),
+answer: "மணிப்பெயர் வகை",
+explanation: "தானியங்கள் மற்றும் விதைகளைக் குறிக்கும் சொல் 'மணிப்பெயர் வகை' (கடலை, விதை, கொட்டை) ஆகும்."
+},
+// இயல் 2
+{
+unit: "இயல் 2 - உயிரின் ஓசை",
+q: "பரிபாடல் அடியில் 'விசும்பில், இசையில்' ஆகிய சொற்கள் குறிப்பவை எவை?",
+options: new Array(
+"வானத்தையும் பாட்டையும்",
+"வான்வெளியில், பேரொலியில்",
+"வானத்தில், பூமியையும்",
+"வானத்தையும் பேரொலியையும்"
+),
+answer: "வான்வெளியில், பேரொலியில்",
+explanation: "பரிபாடலில் 'விசும்பில்' என்பது வான்வெளியிலும், 'இசையில்' என்பது பேரொலியிலும் என்ற பொருளைத் தருகிறது."
+},
+{
+unit: "இயல் 2 - உயிரின் ஓசை",
+q: "செய்தி 1 - ஒவ்வோர் ஆண்டும் சூன் 15ஐ உலகக் காற்று நாளாகக் கொண்டாடி வருகிறோம்.\nசெய்தி 2 - காற்றாலை மின் உற்பத்தியில் இந்தியாவில் தமிழ்நாடு இரண்டாமிடம் என்பது எனக்குப் பெருமையே.\nசெய்தி 3 - இந்தியாவிற்குத் தேவையான மழை அளவில் எழுபது விழுக்காடு மழையைத் தென்மேற்குப் பருவக்காற்றாகக் கொடுக்கின்றேன்.",
+options: new Array(
+"செய்தி 1 மட்டும் சரி",
+"செய்தி 1, 2 ஆகியன சரி",
+"செய்தி 3 மட்டும் சரி",
+"செய்தி 1, 3 ஆகியன சரி"
+),
+answer: "செய்தி 1, 3 ஆகியன சரி",
+explanation: "பாடநூல் பக்கம் 26-ன்படி காற்றாலை மின் உற்பத்தியில் இந்தியாவில் தமிழ்நாடு முதலிடம் வகிக்கிறது; எனவே செய்தி 2 தவறானது. செய்தி 1 மற்றும் 3 சரியானவை."
+},
+{
+unit: "இயல் 2 - உயிரின் ஓசை",
+q: "பொருந்தும் விடைவரிசையைத் தேர்ந்தெடுக்க.\nஅ) கொண்டல் - 1. மேற்கு\nஆ) கோடை - 2. தெற்கு\nஇ) வாடை - 3. கிழக்கு\nஈ) தென்றல் - 4. வடக்கு",
+options: new Array(
+"1, 2, 3, 4",
+"3, 1, 4, 2",
+"4, 3, 2, 1",
+"3, 4, 1, 2"
+),
+answer: "3, 1, 4, 2",
+explanation: "கொண்டல் - கிழக்கு (3), கோடை - மேற்கு (1), வாடை - வடக்கு (4), தென்றல் - தெற்கு (2)."
+},
+{
+unit: "இயல் 2 - உயிரின் ஓசை",
+q: "'மகிழுந்து வருமா?' என்பது -",
+options: new Array(
+"விளித்தொடர்",
+"எழுவாய்த்தொடர்",
+"வினையெச்சத்தொடர்",
+"பெயரெச்சத்தொடர்"
+),
+answer: "எழுவாய்த்தொடர்",
+explanation: "எழுவாயுடன் (மகிழுந்து) வினாப் பயனிலை (வருமா?) தொடர்ந்து வருவதால் இது எழுவாய்த்தொடர் ஆகும்."
+},
+{
+unit: "இயல் 2 - உயிரின் ஓசை",
+q: "அறிஞருக்கு நூல், அறிஞரது நூல் ஆகிய சொற்றொடர்களில் பொருளை வேறுபடுத்தக் காரணமாக அமைந்தது -",
+options: new Array(
+"வேற்றுமை உருபு",
+"எழுவாய்",
+"உவம உருபு",
+"உரிச்சொல்"
+),
+answer: "வேற்றுமை உருபு",
+explanation: "'கு' (நான்காம் வேற்றுமை உருபு) மற்றும் 'அது' (ஆறாம் வேற்றுமை உருபு) ஆகிய வேற்றுமை உருபுகளே பொருளை வேறுபடுத்துகின்றன."
+},
+// இயல் 3
+{
+unit: "இயல் 3 - கூட்டாஞ்சோறு",
+q: "பின்வருவனவற்றுள் முறையான தொடர் எது?",
+options: new Array(
+"தமிழர் பண்பாட்டில் தனித்த வாழை இலைக்கு இடமுண்டு.",
+"தமிழர் வாழை இலைக்குப் பண்பாட்டில் தனித்த இடமுண்டு.",
+"தமிழர் பண்பாட்டில் வாழை இலைக்குத் தனித்த இடமுண்டு.",
+"தமிழர் வாழை பண்பாட்டில் தனித்த இலைக்கு இடமுண்டு."
+),
+answer: "தமிழர் பண்பாட்டில் வாழை இலைக்குத் தனித்த இடமுண்டு.",
+explanation: "சொற்கள் பொருள் மயக்கமின்றி இலக்கண முறைப்படி அமைந்த சரியான தொடர் இதுவே."
+},
+{
+unit: "இயல் 3 - கூட்டாஞ்சோறு",
+q: "காலில் அணியும் அணிகலனைக் குறிப்பது __________",
+options: new Array(
+"சுட்டி",
+"கிண்கிணி",
+"குழை",
+"சூழி"
+),
+answer: "கிண்கிணி",
+explanation: "சிலம்பு, கிண்கிணி ஆகியவை காலில் அணிவன (சுட்டி - நெற்றி, குழை - காது, சூழி - தலை)."
+},
+{
+unit: "இயல் 3 - கூட்டாஞ்சோறு",
+q: "காசிக்காண்டம் என்பது -",
+options: new Array(
+"காசி நகரத்தின் வரலாற்றைப் பாடும் நூல்",
+"காசி நகரத்தைக் குறிக்கும் மறுபெயர்",
+"காசி நகரத்தின் பெருமையைப் பாடும் நூல்",
+"காசி நகரத்திற்கு வழிப்படுத்தும் நூல்"
+),
+answer: "காசி நகரத்தின் பெருமையைப் பாடும் நூல்",
+explanation: "அதிவீரராம பாண்டியர் இயற்றிய காசிக்காண்டம் காசி நகரத்தின் பெருமைகளைக் கூறும் நூலாகும்."
+},
+{
+unit: "இயல் 3 - கூட்டாஞ்சோறு",
+q: "'விருந்தினரைப் பேணுவதற்குப் பொருள் தேவைப்பட்டதால், தன் கருங்கோட்டுச் சீறியாழைப் பணையம் வைத்து விருந்தளித்தான் என்கிறது புறநானூறு'. இச்செய்தி உணர்த்தும் விருந்து போற்றிய நிலை -",
+options: new Array(
+"நிலத்திற்கேற்ற விருந்து",
+"இன்மையிலும் விருந்து",
+"அல்லிலும் விருந்து",
+"உற்றாரின் விருந்து"
+),
+answer: "இன்மையிலும் விருந்து",
+explanation: "வறுமையிலும் (இன்மையிலும்) தன்னிடமிருந்த யாழைப் பணையம் வைத்து விருந்தளித்ததை இச்செய்தி உணர்த்துகிறது."
+},
+{
+unit: "இயல் 3 - கூட்டாஞ்சோறு",
+q: "நன்மொழி என்பது -",
+options: new Array(
+"பண்புத்தொகை",
+"உவமைத்தொகை",
+"அன்மொழித்தொகை",
+"உம்மைத்தொகை"
+),
+answer: "பண்புத்தொகை",
+explanation: "நன்மொழி = நன்மை + மொழி எனப் பிரிந்து 'மை' விகுதி மறைந்து வருவதால் இது பண்புத்தொகை ஆகும்."
+},
+// இயல் 4
+{
+unit: "இயல் 4 - மணற்கேணி",
+q: "கீழ்க்காண்பனவற்றுள் எந்த இலக்கியம் பிறமொழிப் படைப்பினைத் தழுவித் தமிழில் படைக்கப்பட்டது?",
+options: new Array(
+"திருக்குறள்",
+"கம்பராமாயணம்",
+"கலித்தொகை",
+"சிலப்பதிகாரம்"
+),
+answer: "கம்பராமாயணம்",
+explanation: "வடமொழியில் வால்மீகி இயற்றிய இராமாயணத்தைத் தழுவி கம்பர் தமிழில் கம்பராமாயணத்தைப் படைத்தார்."
+},
+{
+unit: "இயல் 4 - மணற்கேணி",
+q: "இடைக்காடனாரின் பாடலை இகழ்ந்தவர் _____ இடைக்காடனாரிடம் அன்பு வைத்தவர் _____",
+options: new Array(
+"அமைச்சர், மன்னன்",
+"அமைச்சர், இறைவன்",
+"இறைவன், மன்னன்",
+"மன்னன், இறைவன்"
+),
+answer: "மன்னன், இறைவன்",
+explanation: "இடைக்காடனாரின் பாடலை மன்னன் குலேசபாண்டியன் இகழ்ந்தான்; இறைவன் இடைக்காடனாரிடம் அன்பு வைத்திருந்தார்."
+},
+{
+unit: "இயல் 4 - மணற்கேணி",
+q: "உவப்பின் காரணமாக அஃறிணையை உயர்திணையாகக் கொள்வது _____",
+options: new Array(
+"இட வழுவமைதி",
+"பால் வழுவமைதி",
+"திணை வழுவமைதி",
+"கால வழுவமைதி"
+),
+answer: "திணை வழுவமைதி",
+explanation: "'என் அம்மை வந்தாள்' என்று மாட்டைப் பார்த்து மகிழ்ச்சியால் (உவப்பு) உயர்திணையாகக் கூறுவது திணை வழுவமைதி."
+},
+{
+unit: "இயல் 4 - மணற்கேணி",
+q: "இரவீந்திரநாத தாகூர் _____ மொழியில் எழுதிய கவிதைத் தொகுப்பான கீதாஞ்சலியை _____ மொழியில், மொழிபெயர்த்த பிறகுதான் அவருக்கு நோபல்பரிசு கிடைத்தது.",
+options: new Array(
+"ஆங்கில, வங்காளம்",
+"வங்காள, ஆங்கில",
+"வங்காள, தெலுங்கு",
+"தெலுங்கு, ஆங்கில"
+),
+answer: "வங்காள, ஆங்கில",
+explanation: "தாகூர் வங்காள மொழியில் எழுதிய கீதாஞ்சலியை ஆங்கிலத்தில் மொழிபெயர்த்த பிறகே நோபல் பரிசு பெற்றார்."
+},
+{
+unit: "இயல் 4 - மணற்கேணி",
+q: "படர்க்கைப் பெயரைக் குறிப்பது எது?",
+options: new Array(
+"யாம்",
+"நீவிர்",
+"அவர்",
+"நாம்"
+),
+answer: "அவர்",
+explanation: "'அவர்' என்பது படர்க்கைப் பெயர் (யாம், நாம் - தன்மை; நீவிர் - முன்னிலை)."
+},
+// இயல் 5
+{
+unit: "இயல் 5 - நிலா முற்றம்",
+q: "கூற்று 1 : போராட்டப் பண்புடனே வளர்ந்தவர் கலைஞர்.\nகூற்று 2 : அவருக்குள் இருந்த கலைத்தன்மை வளர அது உதவியது.",
+options: new Array(
+"கூற்று 1 சரி 2 தவறு",
+"கூற்று 1 மற்றும் 2 தவறு",
+"கூற்று 1 தவறு 2 சரி",
+"கூற்று 1 மற்றும் 2 சரி"
+),
+answer: "கூற்று 1 மற்றும் 2 சரி",
+explanation: "பாடநூல் பக்கம் 94-ன்படி போராட்டப் பண்புடனே வளர்ந்த கலைஞருக்குள் இருந்த கலைத்தன்மை வளர அதுவே உதவியது; எனவே இரண்டு கூற்றுகளும் சரி."
+},
+{
+unit: "இயல் 5 - நிலா முற்றம்",
+q: "“மையோமர கதமோமறி கடலோ மழைமுகிலோ“ இப்பாடல் அடியில் குறிப்பிடப்படாத நிறத்தைக் கண்டறிக.",
+options: new Array(
+"கருமை",
+"பச்சை",
+"பழுப்பு",
+"நீலம்"
+),
+answer: "பழுப்பு",
+explanation: "மை (கருமை), மரகதம் (பச்சை), மறிகடல்/மழைமுகில் (நீலம்/கருமை) ஆகிய நிறங்கள் குறிப்பிடப்பட்டுள்ளன; 'பழுப்பு' நிறம் குறிப்பிடப்படவில்லை."
+},
+{
+unit: "இயல் 5 - நிலா முற்றம்",
+q: "தூக்குமேடை என்னும் நாடகத்தின் பாராட்டுவிழாவில்தான், கலைஞர் என்ற சிறப்புப்பெயர் வழங்கப்பட்டது – இத்தொடருக்கான வினா எது?",
+options: new Array(
+"தூக்குமேடை நாடகத்தில் நடித்தவர் யார்?",
+"கலைஞர் என்ற சிறப்புப்பெயர் எப்போது வழங்கப்பட்டது?",
+"தூக்குமேடை என்பது திரைப்படமா? நாடகமா?",
+"யாருக்குப் பாராட்டுவிழா நடத்தப்பட்டது?"
+),
+answer: "கலைஞர் என்ற சிறப்புப்பெயர் எப்போது வழங்கப்பட்டது?",
+explanation: "பாடநூல் வினாவின்படி 'கலைஞர் என்ற சிறப்புப்பெயர் எப்போது வழங்கப்பட்டது?' என்பதே பொருத்தமான வினாத்தொடர்."
+},
+{
+unit: "இயல் 5 - நிலா முற்றம்",
+q: "சித்திரை, வைகாசி மாதங்களை _____ காலம் என்பர்.",
+options: new Array(
+"முதுவேனில்",
+"பின்பனி",
+"முன்பனி",
+"இளவேனில்"
+),
+answer: "இளவேனில்",
+explanation: "சித்திரை, வைகாசி ஆகிய இரு மாதங்களும் 'இளவேனில் காலம்' எனப்படும்."
+},
+{
+unit: "இயல் 5 - நிலா முற்றம்",
+q: "குளிர்காலத்தைப் பொழுதாகக் கொண்ட நிலங்கள் _____",
+options: new Array(
+"முல்லை, குறிஞ்சி, மருத நிலங்கள்",
+"குறிஞ்சி, பாலை, நெய்தல் நிலங்கள்",
+"குறிஞ்சி, மருதம், நெய்தல் நிலங்கள்",
+"மருதம், நெய்தல், பாலை நிலங்கள்"
+),
+answer: "குறிஞ்சி, மருதம், நெய்தல் நிலங்கள்",
+explanation: "குறிஞ்சி (குளிர்காலம், முன்பனி), மருதம் மற்றும் நெய்தல் (ஆறு பெரும்பொழுதுகள்) ஆகிய நிலங்கள் குளிர்காலத்தைப் பொழுதாகக் கொண்டுள்ளன."
+},
+// இயல் 6
+{
+unit: "இயல் 6 - விதை நெல்",
+q: "சரியான அகரவரிசையைத் தேர்ந்தெடுக்க.",
+options: new Array(
+"உழவு, மண், ஏர், மாடு",
+"மண், மாடு, ஏர், உழவு",
+"உழவு, ஏர், மண், மாடு",
+"ஏர், உழவு, மாடு, மண்"
+),
+answer: "உழவு, ஏர், மண், மாடு",
+explanation: "உயிர் எழுத்துகள் (உ, ஏ) முதலில் வந்து, அதன்பின் உயிர்மெய் எழுத்துகள் (ம, மா) அகர வரிசைப்படி அமைந்துள்ளன."
+},
+{
+unit: "இயல் 6 - விதை நெல்",
+q: "தமிழினத்தை ஒன்றுபடுத்தும் இலக்கியமாக ம.பொ.சி. கருதியது _____",
+options: new Array(
+"திருக்குறள்",
+"புறநானூறு",
+"கம்பராமாயணம்",
+"சிலப்பதிகாரம்"
+),
+answer: "சிலப்பதிகாரம்",
+explanation: "மூவேந்தர் நாடுகளையும் இணைக்கும் சிலப்பதிகாரத்தையே தமிழினத்தை ஒன்றுபடுத்தும் இலக்கியமாக ம.பொ.சி. கருதினார்."
+},
+{
+unit: "இயல் 6 - விதை நெல்",
+q: "நச்சிலைவேல் கோக்கோதை நாடு, நல்யானைக் கோக்கிள்ளி நாடு - இத்தொடர்களில் குறிப்பிடப்படுகின்ற நாடுகள் முறையே,",
+options: new Array(
+"பாண்டிய நாடு, சேர நாடு",
+"சோழ நாடு, சேர நாடு",
+"சேர நாடு, சோழ நாடு",
+"சோழ நாடு, பாண்டிய நாடு"
+),
+answer: "சேர நாடு, சோழ நாடு",
+explanation: "கோக்கோதை (சேர மன்னன்) - சேர நாடு; கோக்கிள்ளி (சோழ மன்னன்) - சோழ நாடு."
+},
+{
+unit: "இயல் 6 - விதை நெல்",
+q: "இருநாட்டு அரசர்களும் தும்பைப் பூவைச் சூடிப் போரிடுவதன் காரணம் _____",
+options: new Array(
+"நாட்டைக் கைப்பற்றல்",
+"ஆநிரை கவர்தல்",
+"வலிமையை நிலைநாட்டல்",
+"கோட்டையை முற்றுகையிடல்"
+),
+answer: "வலிமையை நிலைநாட்டல்",
+explanation: "வெற்றி ஒன்றையே குறிக்கோளாகக் கொண்டு இருபெரும் வேந்தர்கள் தம் வலிமையை நிலைநாட்டுவது தும்பைத்திணை ஆகும்."
+},
+{
+unit: "இயல் 6 - விதை நெல்",
+q: "‘மாலவன் குன்றம் போனாலென்ன? வேலவன் குன்றமாவது எங்களுக்கு வேண்டும்’ - மாலவன் குன்றமும் வேலவன் குன்றமும் குறிப்பவை முறையே-",
+options: new Array(
+"திருப்பதியும் திருத்தணியும்",
+"திருத்தணியும் திருப்பதியும்",
+"திருப்பதியும் திருச்செந்தூரும்",
+"திருப்பரங்குன்றமும் பழனியும்"
+),
+answer: "திருப்பதியும் திருத்தணியும்",
+explanation: "மாலவன் (திருமால்) குன்றம் - திருப்பதி; வேலவன் (முருகன்) குன்றம் - திருத்தணி."
+},
+// இயல் 7
+{
+unit: "இயல் 7 - பெருவழி",
+q: "மேன்மை தரும் அறம் என்பது-",
+options: new Array(
+"கைம்மாறு கருதாமல் அறம் செய்வது",
+"மறுபிறப்பில் பயன் பெறலாம் என்ற நோக்கில் அறம் செய்வது",
+"புகழ் கருதி அறம் செய்வது",
+"பதிலுதவி பெறுவதற்காக அறம் செய்வது"
+),
+answer: "கைம்மாறு கருதாமல் அறம் செய்வது",
+explanation: "எவ்வித வணிக நோக்கமும் கைம்மாறும் கருதாமல் அறம் செய்வதே மேன்மை தரும் அறம் ஆகும்."
+},
+{
+unit: "இயல் 7 - பெருவழி",
+q: "உலகமே வறுமையுற்றாலும் கொடுப்பவன் என்றும் பொருள்களின் இருப்பைக் கூட அறியாமல் கொடுப்பவன் என்றும் பாராட்டப்படுவோர் யாவர்?",
+options: new Array(
+"உதியன்; சேரலாதன்",
+"அதியன்; பெருஞ்சாத்தன்",
+"பேகன்; கிள்ளிவளவன்",
+"நெடுஞ்செழியன்; திருமுடிக்காரி"
+),
+answer: "அதியன்; பெருஞ்சாத்தன்",
+explanation: "உலகமே வறுமையுற்றாலும் கொடுப்பவன் அதியன் (அதியமான்); பொருள்களின் இருப்பைக் கூட அறியாமல் கொடுப்பவன் பெருஞ்சாத்தன்."
+},
+{
+unit: "இயல் 7 - பெருவழி",
+q: "வண்ணதாசனுக்குச் சாகித்திய அகாதெமி விருது பெற்றுத் தந்த நூல் எது?",
+options: new Array(
+"ஒரு சிறு இசை",
+"முன்பின்",
+"அந்நியமற்ற நதி",
+"உயரப் பறத்தல்"
+),
+answer: "ஒரு சிறு இசை",
+explanation: "2016-ஆம் ஆண்டில் வண்ணதாசனின் 'ஒரு சிறு இசை' எனும் சிறுகதைத் தொகுப்பிற்கு சாகித்திய அகாதெமி விருது வழங்கப்பட்டது."
+},
+{
+unit: "இயல் 7 - பெருவழி",
+q: "பூக்கையைக் குவித்துப் பூவே புரிவொடு காக்க என்று _____ வேண்டினார்.",
+options: new Array(
+"கருணையன், எலிசபெத்துக்காக",
+"எலிசபெத், தமக்காக",
+"கருணையன், பூக்களுக்காக",
+"எலிசபெத், பூமிக்காக"
+),
+answer: "கருணையன், எலிசபெத்துக்காக",
+explanation: "கருணையன் தன் தாய் எலிசபெத்தின் உடலைப் பூமித்தாய் அன்போடு காக்க வேண்டும் என வேண்டினார்."
+},
+{
+unit: "இயல் 7 - பெருவழி",
+q: "சிலப்பதிகாரத்திலும் மணிமேகலையிலும் அமைந்த பாவினம்-",
+options: new Array(
+"அகவற்பா",
+"வெண்பா",
+"வஞ்சிப்பா",
+"கலிப்பா"
+),
+answer: "அகவற்பா",
+explanation: "சிலப்பதிகாரம், மணிமேகலை ஆகிய இரட்டைக் காப்பியங்களும் அகவற்பாவில் (ஆசிரியப்பா) அமைந்தவை."
+}
+);
+const $=id=>document.getElementById(id);
+let activeQuestions=[], answers=[], index=0, student='', quizFinished=false;
+const unitNames=[...new Set(quizData.map(x=>x.unit))];
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+// கேள்வி/விடைகளில் <sup> மற்றும் <sub> குறிச்சொற்களைப் பாதுகாப்பாகக் காட்டுகிறது.
+function rich(s){return escapeHTML(s).replace(/&lt;(\/?)(sup|sub)&gt;/gi,'<$1$2>');}
+function shuffle(a){let b=a.slice();for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;}
+function setupLessons(){const box=$('lessonChoices');box.innerHTML='';unitNames.forEach((u,i)=>{let label=document.createElement('label');label.className='lesson';label.innerHTML=`<input type="checkbox" value="${escapeHTML(u)}" checked><span>${escapeHTML(u)}</span>`;box.appendChild(label);});}
+function getHistory(){try{return JSON.parse(localStorage.getItem('tamilQuizHistory')||'[]')}catch(e){return []}}
+function saveHistory(item){let h=getHistory();h.unshift(item);localStorage.setItem('tamilQuizHistory',JSON.stringify(h.slice(0,100)));renderHistory();}
+function renderHistory(){let h=getHistory();if(!h.length){$('historyArea').innerHTML='<p class="small">இதுவரை பதிவுகள் இல்லை.</p>';return;}let table='<table class="history"><thead><tr><th>மாணவர்</th><th>மதிப்பெண்</th><th>சதவீதம்</th><th>தேதி / நேரம்</th></tr></thead><tbody>';h.forEach(x=>{table+=`<tr><td>${escapeHTML(x.name)}</td><td>${x.score}/${x.total}</td><td>${x.percent}%</td><td>${escapeHTML(x.date)}</td></tr>`});$('historyArea').innerHTML=table+'</tbody></table>';}
+$('selectAll').onclick=()=>document.querySelectorAll('#lessonChoices input').forEach(x=>x.checked=true);
+$('clearAll').onclick=()=>document.querySelectorAll('#lessonChoices input').forEach(x=>x.checked=false);
+$('clearHistory').onclick=()=>{if(confirm('மாணவர் மதிப்பெண் பதிவேட்டை முழுவதுமாக அழிக்கவா?')){localStorage.removeItem('tamilQuizHistory');renderHistory();}};
+function beginQuiz(){student=$('studentName').value.trim();if(!student){alert('மாணவர் பெயரை உள்ளிடவும்.');$('studentName').focus();return;}
+let chosen=[...document.querySelectorAll('#lessonChoices input:checked')].map(x=>x.value);if(!chosen.length){alert('குறைந்தது ஒரு இயலையாவது தேர்ந்தெடுக்கவும்.');return;}
+let pool=quizData.filter(q=>chosen.includes(q.unit));if(!pool.length){alert('தேர்ந்தெடுத்த இயலில் வினாக்கள் இல்லை.');return;}
+let count=$('questionCount').value==='all'?pool.length:Math.min(Number($('questionCount').value),pool.length);
+activeQuestions=shuffle(pool).slice(0,count).map(q=>({...q,options:shuffle(q.options)}));answers=Array(activeQuestions.length).fill(null);index=0;quizFinished=false;
+$('setup').classList.add('hidden');$('result').classList.add('hidden');$('quizArea').classList.remove('hidden');renderQuestion();}
+function score(){return answers.reduce((n,a,i)=>n+(a===activeQuestions[i].answer?1:0),0)}
+function renderQuestion(){let q=activeQuestions[index],a=answers[index];$('counter').textContent=`மாணவர்: ${student} | வினா: ${index+1}/${activeQuestions.length}`;$('score').textContent=`மதிப்பெண்: ${score()}`;$('unit').textContent=q.unit;$('question').innerHTML=rich((index+1)+'. '+q.q);$('options').innerHTML='';let labels=['அ) ','ஆ) ','இ) ','ஈ) '];q.options.forEach((opt,i)=>{let b=document.createElement('button');b.className='option';b.innerHTML=rich(labels[i]+opt);if(a!==null){b.disabled=true;if(opt===q.answer)b.classList.add('correct');else if(opt===a)b.classList.add('wrong');}else b.onclick=()=>choose(opt);$('options').appendChild(b);});
+let fb=$('feedback');if(a===null){fb.classList.add('hidden');fb.innerHTML='';}else{fb.classList.remove('hidden');let ok=a===q.answer;fb.className='feedback '+(ok?'success':'error');fb.innerHTML=`<strong>${ok?'சரியான விடை! பாராட்டுகள்!':'தவறான விடை.'}</strong><br>${ok?'':'சரியான விடை: '+rich(q.answer)+'<br>'}விளக்கம்: ${rich(q.explanation)}`;}
+$('prevBtn').disabled=index===0;$('nextBtn').textContent=index===activeQuestions.length-1?'தேர்வை முடி':'அடுத்த வினா';buildPalette();}
+function choose(opt){if(answers[index]!==null)return;answers[index]=opt;renderQuestion();}
+function buildPalette(){let g=$('paletteGrid');g.innerHTML='';activeQuestions.forEach((q,i)=>{let b=document.createElement('button');b.className='pal';b.textContent=i+1;if(i===index)b.classList.add('active');if(answers[i]!==null)b.classList.add(answers[i]===q.answer?'good':'bad');b.onclick=()=>{index=i;renderQuestion()};g.appendChild(b);});}
+$('prevBtn').onclick=()=>{if(index>0){index--;renderQuestion()}};
+$('nextBtn').onclick=()=>{if(index<activeQuestions.length-1){index++;renderQuestion()}else finishQuiz()};
+$('finishBtn').onclick=()=>{if(confirm('தேர்வை இப்போது நிறைவு செய்யவா?'))finishQuiz()};
+$('shuffleBtn').onclick=()=>{if(confirm('வினாக்களின் வரிசையை மாற்றவா?')){activeQuestions=shuffle(activeQuestions).map(q=>({...q,options:shuffle(q.options)}));answers=Array(activeQuestions.length).fill(null);index=0;renderQuestion();}};
+function finishQuiz(){if(quizFinished)return;quizFinished=true;let s=score(),t=activeQuestions.length,p=Math.round(s/t*100);let date=new Date().toLocaleString('ta-IN');saveHistory({name:student,score:s,total:t,percent:p,date});$('quizArea').classList.add('hidden');$('result').classList.remove('hidden');$('resultStudent').textContent='மாணவர் பெயர்: '+student;$('finalScore').textContent=`${s} / ${t}`;$('percent').textContent=p+'%';$('message').textContent=p>=80?'அருமை! மிகச் சிறந்த மதிப்பெண்!':p>=50?'நன்று! தொடர்ந்து பயிற்சி செய்யுங்கள்.':'விடாமுயற்சியுடன் மீண்டும் பயிற்சி செய்யுங்கள்.';}
+$('reviewBtn').onclick=()=>{$('result').classList.add('hidden');$('quizArea').classList.remove('hidden');index=0;renderQuestion();};
+function backToSetup(clearName){$('quizArea').classList.add('hidden');$('result').classList.add('hidden');$('setup').classList.remove('hidden');if(clearName)$('studentName').value='';$('studentName').focus();}
+$('nextStudentBtn').onclick=()=>backToSetup(true);$('newQuizBtn').onclick=()=>backToSetup(false);
+$('startBtn').onclick=beginQuiz;
+setupLessons();renderHistory();
+</script></body></html>
